@@ -57,12 +57,13 @@ flowchart LR
 
 ---
 
-## 4. Modèle de Menace & Limites Assumées
+## 4. Documentation d'Ingénierie & Limites Assumées
 
-La démarche sécurité repose sur une analyse de risques formalisée avant implémentation :
-* **Modèle de menace (EBIOS / STRIDE) :** [`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md) *(en rédaction)*
-* **Spécification du protocole binaire v1 :** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) *(en rédaction)*
-* **Journal des décisions d'architecture :** [`docs/ADR.md`](docs/ADR.md) *(en rédaction)*
+La démarche sécurité repose sur une spécification et une analyse de risques formalisées **avant implémentation** :
+* **Cahier des charges technique & sécurité :** [`docs/CDC.md`](docs/CDC.md)
+* **Modèle de menace (EBIOS / STRIDE) :** [`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md)
+* **Spécification du protocole binaire v1 (`c2s`/`s2c`) :** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) · Vecteur partagé : [`tests/vectors/protocol_v1_vectors.json`](tests/vectors/protocol_v1_vectors.json)
+* **Journal des décisions d'architecture (`ADR-01` à `ADR-05`) :** [`docs/ADR.md`](docs/ADR.md)
 
 ### Hors périmètre assumé en v1 (risque résiduel documenté)
 * **Compromission locale / physique de la sonde :** l'accès physique avec extraction mémoire ou compromission root du téléphone n'est pas couvert en v1.

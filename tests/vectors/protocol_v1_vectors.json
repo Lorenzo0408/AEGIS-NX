@@ -1,0 +1,36 @@
+{
+  "protocol_version": "0x01",
+  "psk": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "salt": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+  "handshake_21b": "4145475801a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+  "info_c2s": "AEGIS-NX-v1-c2s",
+  "info_s2c": "AEGIS-NX-v1-s2c",
+  "k_c2s": "027d21d00924fa3eb88bc0570402abf3cf42da83649c0b3bfc7968c4e7334afb",
+  "k_s2c": "585757d805ddfbbe67fcc1f5f957b836b6eb6120771601de6b27515fbd779c9a",
+  "c2s_heartbeat": {
+    "nonce_prefix": "11223344",
+    "seq_num": 1,
+    "version": 1,
+    "msg_type": "0x01",
+    "timestamp_ms": 1795636800000,
+    "plaintext_utf8": "{\"device_id\":\"NX569J\",\"mode\":\"SENTINEL\",\"battery_pct\":85}",
+    "nonce": "112233440000000000000001",
+    "aad": "0101000001a2144b2a00",
+    "ciphertext_and_tag": "7c9a1ba4796446b20e473df2a19404bbb1be743df08ec0fc9526374f670d736817e01f4bb8b2160469e040fafa39b564ed8befe1f5caeef3b5b69192d49001e77178fde53fd3e5c867",
+    "frame_len": 95,
+    "full_frame": "0000005f1122334400000000000000010101000001a2144b2a007c9a1ba4796446b20e473df2a19404bbb1be743df08ec0fc9526374f670d736817e01f4bb8b2160469e040fafa39b564ed8befe1f5caeef3b5b69192d49001e77178fde53fd3e5c867"
+  },
+  "s2c_ack": {
+    "nonce_prefix": "55667788",
+    "seq_num": 1,
+    "version": 1,
+    "msg_type": "0x10",
+    "timestamp_ms": 1795636800050,
+    "plaintext_utf8": "{\"ack_seq\":1,\"status\":\"OK\"}",
+    "nonce": "556677880000000000000001",
+    "aad": "0110000001a2144b2a32",
+    "ciphertext_and_tag": "b0242097c9149258f09773fdb3491823ba95e5eb60a8c8bdccfddc1512a34eac50a49b18bdd612bf30b2e2",
+    "frame_len": 65,
+    "full_frame": "000000415566778800000000000000010110000001a2144b2a32b0242097c9149258f09773fdb3491823ba95e5eb60a8c8bdccfddc1512a34eac50a49b18bdd612bf30b2e2"
+  }
+}
