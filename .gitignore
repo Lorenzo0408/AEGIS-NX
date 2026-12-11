@@ -1,0 +1,21 @@
+# Secrets & captures (JAMAIS dans Git)
+*.env
+*.psk
+*.pcap
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Android / Gradle
+mobile-sensor/.gradle/
+mobile-sensor/build/
+mobile-sensor/app/build/
+mobile-sensor/local.properties
+*.iml
+.idea/
